@@ -209,6 +209,7 @@ Hình 4.4: Sơ đồ vật lý tầng 2 của công ty
 Hình 4.5: Sơ đồ vật lý tổng quan của công ty 
 
 ![Chú thích các loại dây trong sơ đồ vật lý ](/img/hinh4.6.png)
+
 Hình 4.6: Chú thích các loại dây trong sơ đồ vật lý 
 
 ### 4.4  Chi phí hệ thống 
